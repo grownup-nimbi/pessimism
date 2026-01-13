@@ -1,0 +1,11 @@
+# Default owner for everything
+* @grownup-nimbi
+
+# Common Go project directories (adjust if your layout differs)
+cmd/** @grownup-nimbi
+internal/** @grownup-nimbi
+pkg/** @grownup-nimbi
+
+# Repo automation/config
+.github/** @grownup-nimbi
+scripts/** @grownup-nimbi
