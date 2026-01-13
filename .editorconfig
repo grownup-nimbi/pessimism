@@ -1,0 +1,21 @@
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+# Go follows Go conventions (tabs)
+[*.go]
+indent_style = tab
+indent_size = 8
+
+# Config files (2 spaces)
+[*.{yml,yaml,json,toml}]
+indent_style = space
+indent_size = 2
+
+# Markdown sometimes uses trailing spaces intentionally for line breaks
+[*.md]
+trim_trailing_whitespace = false
